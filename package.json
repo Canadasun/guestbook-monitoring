@@ -8,14 +8,14 @@
     "test": "node --require ts-node/register --test tests/*.test.ts"
   },
   "devDependencies": {
-    "@types/node": "22.20.5",
+    "@types/node": "22.20.7",
     "ts-node": "^10.9.2",
     "typescript": "^5.0.0"
   },
   "dependencies": {
-    "@pulumi/kubernetes": "4.34.2",
-    "@pulumi/pulumi": "3.273.0",
-    "@pulumi/random": "4.21.4"
+    "@pulumi/kubernetes": "4.35.0",
+    "@pulumi/pulumi": "3.278.0",
+    "@pulumi/random": "4.21.6"
   },
   "license": "Apache-2.0",
   "engines": {
